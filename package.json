@@ -1,6 +1,6 @@
 {
   "name": "portafolio-web",
-    "description": "Plantilla de portafolio para la asignatura de Apps y arte y Multimedia",
+  "description": "Plantilla de portafolio para la asignatura de Apps y arte y Multimedia",
   "author": "Helen Cedeño",
   "private": true,
   "version": "0.0.0",
@@ -11,10 +11,13 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@lucide/vue": "^1.71.0",
+    "@lucide/vue": "^1.78.0",
     "@tailwindcss/vite": "^4.3.5",
+    "@vueuse/core": "^15.1.0",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-vue": "^8.6.0",
     "reka-ui": "^2.11.0",
     "tailwindcss": "^4.3.5",
     "vue": "^3.5.44",

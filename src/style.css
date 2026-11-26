@@ -123,6 +123,6 @@
   }
   body {
     @apply bg-background text-foreground;
-    background-color: rgba(112, 18, 18, 0.877);
+    background-color: rgba(75, 11, 11, 0.877);
   }
 }

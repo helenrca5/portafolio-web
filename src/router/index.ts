@@ -1,5 +1,6 @@
 import Home from "@/pages/home/Home.vue";
 import Paintings from "@/pages/paintings/Paintings.vue";
+import Info from "@/pages/info/Info.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
 
 
@@ -16,6 +17,11 @@ export const router = createRouter({
       path: '/paintings',
       name: 'paintings',
       component: Paintings
+    },
+    {
+      path: '/info',
+      name: 'info',
+      component: Info
     },
     {
       path: '/:patchMatch(.*)',

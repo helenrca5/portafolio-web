@@ -19,9 +19,10 @@ import { RouterLink } from 'vue-router';
 
   <div class="relative z-20 -mt-20 flex flex-col items-center justify-center gap-4 sm:-mt-24 sm:flex-row">
     <Button
-    class=" relative mr-2 w-45 text-white opacity-70"
-    >
+    class=" relative mr-2 w-45 text-white opacity-70">
+    <RouterLink to="/info">
     Get to know me
+    </RouterLink>
     </Button>
 
     <Button
