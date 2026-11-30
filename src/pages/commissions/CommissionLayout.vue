@@ -1,5 +1,12 @@
 <script setup lang="ts">
+import {House} from '@lucide/vue'
+import { useRouter } from 'vue-router'
 
+const router = useRouter()
+
+function goHome() {
+    router.push('/')
+}
 </script>
 
 <template>

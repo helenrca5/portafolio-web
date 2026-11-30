@@ -3,9 +3,11 @@ import Button from '@/components/ui/button/Button.vue';
 import Card from '@/components/ui/card/Card.vue';
 import CardContent from '@/components/ui/card/CardContent.vue';
 import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
+Carousel,
+CarouselContent,
+CarouselItem,
+CarouselPrevious,
+CarouselNext,
 } from '@/components/ui/carousel'
 import { House } from '@lucide/vue'
 import { useRouter } from 'vue-router'
@@ -37,6 +39,15 @@ const photosWatercolors = [
   '/images/watercolors/body5.jpeg',
 ]
 
+const photosCharcoal = [
+  '/images/charcoal/DIBUJO.jpeg',
+  '/images/charcoal/dibujo 2.jpeg',
+  '/images/charcoal/dibujo 3.jpeg',
+  '/images/charcoal/dibujo 4.jpeg',
+  '/images/charcoal/dibujo 5.jpeg',
+  '/images/charcoal/dibujo 6.jpeg',
+]
+
 
 function scrollToOleo() {
   document.getElementById('oleo')?.scrollIntoView({ behavior: 'smooth' })
@@ -52,6 +63,7 @@ function scrollToWatercolors() {
 </script>
 
 <template>
+
  <div class="relative">
         <Button
           type="button"
@@ -71,6 +83,9 @@ function scrollToWatercolors() {
 
  </div>
 
+
+
+ 
 <div>
     <h2 class="text-xl font-Helvetica-bold mb-4 text-center text-white mt-4">
         <a href="#oleo" @click.prevent="scrollToOleo"
@@ -86,8 +101,21 @@ function scrollToWatercolors() {
 </div>
 
 
- <section id="oleo">
-    <Carousel class=" mt-10 mx-auto w-full max-w-md md:max-w-2xl lg:max-w-4xl"
+ <section id="oleo" class="scroll-mt-10 py-12 md:py-16">
+  <div class="mb-6 px-4 text-center">
+    <p class="text-sm uppercase tracking-[0.3em] text-white/60">
+     Traditional Art
+    </p>
+
+    <h2 class="mt-2 text-3xl md:text-4xl font-Helvetica-bold text-white">
+    Oil Paintings
+    </h2>
+
+    <p class="mt-3 mx-auto max-w-xl text-white/70">
+    Una colección de mis obras más recientes centradas en el retrato.
+    </p>
+    </div>
+    <Carousel class="mt-10 mx-auto w-full max-w-[1400px] px-4"
         :opts="{
         dragFree: true,
         loop: true,
@@ -96,48 +124,68 @@ function scrollToWatercolors() {
         <CarouselContent>
           <CarouselItem v-for="photo in photos" :key="photo">
             <div class="p-1">
-                <Card class="bg-black/50 border-none ">
-                    <CardContent class="flex aspect-6/4 items-center justify-center p-6">
+                <Card class="mx-auto w-full max-w-88 bg-black/50 border-none">
+                    <CardContent class="flex w-full items-center justify-center p-2 bg-black/30 p-3 md:p-6">
                       <img
                     :src="photo"
                     alt="Pintura de trabajos anteriores"
-                    class="h-150 w-full object-cover"
+                    class="mx-auto w-full max-w-[320px] sm:max-w-[420px] md:max-w-[560px] lg:max-w-[720px] xl:max-w-[850px] aspect-[4/3] object-contain rounded-lg"
                     />     
                     </CardContent>
                 </Card>
             </div>
           </CarouselItem>
         </CarouselContent>
+        <CarouselPrevious/>
+        <CarouselNext/>
     </Carousel>
  </section>
   
- <section id="grafito">
-    <Carousel class=" mt-10 mx-auto w-full max-w-md md:max-w-2xl lg:max-w-4xl"
+ <section id="grafito" class="scroll-mt-10 py-12 md:py-16">
+  <div class="mb-6 px-4 text-center">
+    <h2 class="mt-2 text-3xl md:text-4xl font-Helvetica-bold text-white">
+    Charcoal Drawings
+    </h2>
+    <p class="mt-3 mx-auto max-w-xl text-white/70">
+    Estudios del cuerpo humano en tiza, carboncillo y más.
+    </p>
+  </div>
+    <Carousel class="mt-10 mx-auto w-full max-w-[1400px] px-4"
         :opts="{
         dragFree: true,
         loop: true,
          }"
         :plugins="[plugin]">
         <CarouselContent>
-          <CarouselItem v-for="photo in photos" :key="photo">
+          <CarouselItem v-for="photo in photosCharcoal" :key="photo">
             <div class="p-1">
-                <Card class="bg-black/50 border-none ">
-                    <CardContent class="flex aspect-6/4 items-center justify-center p-6">
+                <Card class="mx-auto w-full max-w-88 bg-black/50 border-none">
+                    <CardContent class="flex w-full items-center justify-center p-2 bg-black/30 p-3 md:p-6">
                       <img
                     :src="photo"
                     alt="Pintura de trabajos anteriores"
-                    class="h-150 w-full object-cover"
+                    class="mx-auto w-full max-w-[320px] sm:max-w-[420px] md:max-w-[560px] lg:max-w-[720px] xl:max-w-[850px] aspect-[4/3] object-contain rounded-lg"
                     />     
                     </CardContent>
                 </Card>
             </div>
           </CarouselItem>
         </CarouselContent>
+       <CarouselPrevious/>
+       <CarouselNext/>
     </Carousel>
  </section>
 
-  <section id="watercolors">
-    <Carousel class=" mt-10 mx-auto w-full max-w-md md:max-w-2xl lg:max-w-4xl"
+  <section id="watercolors" class="scroll-mt-10 py-12 md:py-16">
+    <div class="mb-6 px-4 text-center">
+      <h2 class="mt-2 text-3xl md:text-4xl font-Helvetica-bold text-white">
+      Watercolors
+      </h2>
+      <p class="mt-3 mx-auto max-w-xl text-white/70">
+      Estudios varios de acuarela.
+      </p>
+  </div>
+    <Carousel class="mt-10 mx-auto w-full max-w-[1400px] px-4"
         :opts="{
         dragFree: true,
         loop: true,
@@ -146,12 +194,12 @@ function scrollToWatercolors() {
         <CarouselContent>
           <CarouselItem v-for="(photo, index) in photosWatercolors" :key="index">
             <div class="p-1">
-                <Card class="bg-black/50 border-none ">
-                    <CardContent class="flex aspect-6/4 items-center justify-center p-6">
+                <Card class="mx-auto w-full max-w-88 bg-black/50 border-none">
+                    <CardContent class="flex w-full items-center justify-center p-2 bg-black/30 p-3 md:p-6">
                       <img
                     :src="photo"
                     alt="Acuarela"
-                    class="h-150 w-full object-cover"
+                    class="mx-auto w-full max-w-[320px] sm:max-w-[420px] md:max-w-[560px] lg:max-w-[720px] xl:max-w-[850px] aspect-[4/3] object-contain rounded-lg"
                     />     
                     </CardContent>
                 </Card>
