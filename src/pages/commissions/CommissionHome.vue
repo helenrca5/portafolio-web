@@ -52,8 +52,27 @@ const { commissionsTypes } = useCommissions()
                 </article>
             </div>
 
-        </section class="grid grid-cols-1 gap-6">
-
+        </section>
+        <section class="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <RouterLink to="/commissions/prices"
+            class="rounded-x1 border border-white/20 p-6 transition hover:bg-white/10">
+            <h3 class="mb-2 text-xl font-semibold">
+                Precios
+            </h3>
+            <p class="text-white/70">
+                Descubre los precios de mis comisiones y encuentra la opción que se ajuste a tu presupuesto.
+            </p>
+            </RouterLink>
+            <RouterLink to="/commissions/process"
+            class="roudned-xl border border-white/20 p-6 transition hover:bg-white/10">
+            <h3 class="mb-2 text-xl font-semibold">
+                Proceso
+            </h3>
+            <p class="text-white/70">
+                Descubre cómo funciona el proceso de comisión y qué esperar en cada etapa.
+            </p>
+            </RouterLink>
+        </section>
     </div>
 </template>
 
