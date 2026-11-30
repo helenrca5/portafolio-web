@@ -27,7 +27,15 @@ const photos = [
   '/images/paint5.jpeg',
 ]
 
-
+const photosWatercolors = [
+  '/images/watercolors/bailarina.jpeg',
+  '/images/watercolors/body2.jpeg',
+  '/images/watercolors/water1.jpeg',
+  '/images/watercolors/bodies.jpeg',
+  '/images/watercolors/body3.jpeg',
+  '/images/watercolors/body4.jpeg',
+  '/images/watercolors/body5.jpeg',
+]
 
 
 function scrollToOleo() {
@@ -128,6 +136,30 @@ function scrollToWatercolors() {
     </Carousel>
  </section>
 
+  <section id="watercolors">
+    <Carousel class=" mt-10 mx-auto w-full max-w-md md:max-w-2xl lg:max-w-4xl"
+        :opts="{
+        dragFree: true,
+        loop: true,
+         }"
+        :plugins="[plugin]">
+        <CarouselContent>
+          <CarouselItem v-for="(photo, index) in photosWatercolors" :key="index">
+            <div class="p-1">
+                <Card class="bg-black/50 border-none ">
+                    <CardContent class="flex aspect-6/4 items-center justify-center p-6">
+                      <img
+                    :src="photo"
+                    alt="Acuarela"
+                    class="h-150 w-full object-cover"
+                    />     
+                    </CardContent>
+                </Card>
+            </div>
+          </CarouselItem>
+        </CarouselContent>
+    </Carousel>
+ </section>
 
 </template>
 
