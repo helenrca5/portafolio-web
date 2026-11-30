@@ -2,7 +2,7 @@ import Home from "@/pages/home/Home.vue";
 import Paintings from "@/pages/paintings/Paintings.vue";
 import Info from "@/pages/info/Info.vue";
 import { createRouter, createWebHashHistory } from "vue-router";
-import Comm from "@/pages/comm/Comm.vue";
+import Comm from "@/pages/commissions/CommissionHome.vue";
 
 
 export const router = createRouter({
@@ -25,8 +25,8 @@ export const router = createRouter({
       component: Info
     },
     {
-      path: '/comm',
-      name: 'comm',
+      path: '/commissions',
+      name: 'commissions',
       component: Comm
     },
     {

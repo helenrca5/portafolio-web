@@ -38,7 +38,7 @@ import { RouterLink } from 'vue-router';
     class=" relative mr-2 w-45 md:py-5 md:px-6 opacity-70"
     variant="default"
     >
-    <RouterLink to="/comm">
+    <RouterLink to="/commissions">
     Commissions
     </RouterLink>
     </Button>
