@@ -206,6 +206,8 @@ function scrollToWatercolors() {
             </div>
           </CarouselItem>
         </CarouselContent>
+        <CarouselPrevious/>
+        <CarouselNext/>
     </Carousel>
  </section>
 
